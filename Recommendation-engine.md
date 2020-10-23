@@ -1,4 +1,4 @@
-In this project, there is implemented a system that recommends a sport based on a given set of answers to questions of the kind "Would you prefer A or B?" and a scale of 5 points between the choices. A recommendation of the three sports that is the closest in features (will be described further) is returned to the user.
+In this project, there is implemented a system that recommends a sport based on a given set of answers to questions of the kind "Would you prefer A or B?" and a scale of 5 points between the choices. A recommendation of the three sports that is the closest in features is returned to the user.
 
 # Models
 The models used for this recommendation is a sport-model and a question-model with two possible answers with their own respective features ("labels"). The sport-model defines a name of the sport and associated features ("labels"). An example might be the sport football with labels team, ball games, summer, outdoors, etc. When a user answers e.g. "Do you prefer an activity that is played outdoors or indoors?" with "indoors" then that answer is marked with a weight of 1 on indoors and 0 on outdoors (more information about weights below). 
