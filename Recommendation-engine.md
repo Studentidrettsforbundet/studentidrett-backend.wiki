@@ -11,6 +11,6 @@ Now, with a way to assign weights to the preferences of the user and a mapping o
 
 A pretty simplistic implementation of k-Nearest Neighbors (kNN) is then implemented using a simple Euclidean Distance measure on the resulting 1xd-vectors of answers and sport-labels (where d is the amount of relevant labels). Imagine a vector for football that is [1,0] to illustrate the labels [outdoors, indoors] and equivalent for answers from the user. The following formula is then applied to find the distance between the two vectors, with a lower distance being better:
 
-![Euclidean distance](https://latex.codecogs.com/gif.latex?d%28answer%2C%20sport%29%3D%5Csqrt%7B%5Csum_%7Bi%3D1%7D%5Ed%20%28answer_i%20-%20sport_i%29%5E2%7D)
+![Euclidean distance](https://latex.codecogs.com/gif.latex?distance%28answer%2C%20sport%29%20%3D%20%5Csqrt%7B%5Csum_%7Bi%3D1%7D%5Ed%20%28answer_i%20-%20sport_i%29%5E2%7D)
 
 The top three sports with lowest distance measured is then returned, and a confidence-measure should also be included, but this is not implemented yet as we don't see it as necessary at the moment. 
