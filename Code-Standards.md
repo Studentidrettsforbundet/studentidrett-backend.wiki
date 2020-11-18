@@ -1,4 +1,3 @@
-# Code Standards Back End
 The back end of the project is developed using Python with Django and Django REST Framework, with a PostgreSQL-database. The practices chosen for code standard were initially based on previous experience from the team members, but with input from the customer about their approach to best-practice the code standards became a lot clearer for the team. 
 
 All variables and functions are written with snake-case, while classes are written with Pascal-case. 
