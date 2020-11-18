@@ -46,8 +46,8 @@ The content of each model within the app-folder is the result of using the built
 ---0002_auto_20201005_2318.py \
 ---0003_auto_20201007_1140.py \
 ---0004_auto_20201020_1223.py \
----__init__.py \
---__init__.py \
+---\_\_init\_\_.py \
+--\_\_init\_\_.py \
 --admin.py \
 --apps.py \
 --models.py \
