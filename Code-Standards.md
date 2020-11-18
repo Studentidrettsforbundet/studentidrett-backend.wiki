@@ -38,7 +38,7 @@ The file structure is shown below.
 --elasticsearch \
 --nginx
 
-The content of each model within the app-folder is the result of using the built-in command \verb|python manage.py startapp| which creates a folder with content exemplified by the cities-folder shown below.
+The content of each model within the app-folder is the result of using the built-in command `python manage.py startapp` which creates a folder with content exemplified by the cities-folder shown below.
 
 -cities \
 --migrations \
