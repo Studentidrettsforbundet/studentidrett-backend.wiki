@@ -1,12 +1,10 @@
-The back end of the project is developed using Python with Django and Django REST Framework, with a PostgreSQL-database. The practices chosen for code standard were initially based on previous experience from the team members, but with input from the customer about their approach to best-practice the code standards became a lot clearer for the team. 
-
 All variables and functions are written with snake-case, while classes are written with Pascal-case. 
 
 ## Comments Conventions
 The team tries not to write comments and focus on self-explanatory code. For complicated functions or deviations from a best-practice a comment or similar documentation should be provided as to give context. 
 
 ##  Formatting Conventions
-The team has been recommended to use libraries called \textit{iSort}, \textit{Flake} and \textit{Black} which provide automatic linting and formatting of the code. These libraries are set up to check commits locally as well as running on builds in GitHub Actions. \textit{Prettier} should also be installed in the IDE of preference as to provide as pretty formatting as possible while writing code. 
+The team has been recommended to use libraries called iSort, Flake and Black which provide automatic linting and formatting of the code. These libraries are set up to check commits locally as well as running on builds in GitHub Actions. Prettier should also be installed in the IDE of preference as to provide as pretty formatting as possible while writing code. 
 
 ## Django Conventions
 The team should strive to use as many general components included with Django REST Framework that satisfies the requirements, as to not make the back-end logic over-complicated.
@@ -20,7 +18,7 @@ All branches have dashes between words, and is as short as possible but long eno
 ## Pull requests
 Describe what the pull request (PR) does, Assign other team members as reviewers, and assign yourself to the pull request. Minimum one approval is needed before a merge, and the person that created the PR will merge the branch. Always squash commits, and delete the branch when done.
 
-## FileSstructure conventions
+## File Structure conventions
 The file structure is shown below.
 
 -.github \
